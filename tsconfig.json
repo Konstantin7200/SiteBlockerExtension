@@ -1,5 +1,6 @@
 {
   "compilerOptions": {
+    "types": ["firefox-webext-browser"],
     "target": "ESNext",
     "module": "ESNext",
     "strict": true,

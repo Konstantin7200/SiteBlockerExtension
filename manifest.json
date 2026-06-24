@@ -23,5 +23,11 @@
       "matches": ["*://*.youtube.com/*","*://lichess.org/*"],
       "js": ["dist/siteBlocker.js"]
     }
+  ],
+  "web_accessible_resources": [
+    {
+      "resources": ["blocked.html"],
+      "matches": ["*://*/*"]
+    }
   ]
 }

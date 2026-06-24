@@ -13,7 +13,7 @@
 }
 .Block{
     padding: 3rem;
-    border: 1px solid black;
+    box-shadow: 5px 5px 10px 5px gainsboro;
     border-radius: 1rem;
     font-size: 1.5rem;
 }
